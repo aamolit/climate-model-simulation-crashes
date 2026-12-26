@@ -1,0 +1,14 @@
+data/
+results/
+figures/
+models/
+logs/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.docx
+*.pptx
+*.pdf
+*.zip
